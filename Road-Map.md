@@ -1,16 +1,16 @@
 # Road Map
 
-* OpenSubdiv Toggle - Should be a check box? **WORKING**
-* Keying Sets - **WORKING**
-* Reset Transforms - **WORKING**
+* OpenSubdiv Toggle - Should be a check box?
+* Keying Sets
+* Reset Transforms
     * Define Axis - **NOT WORKING**
-* New Key Type - Need to be able to set current key type as well **WORKING**
-* X-Ray Toggle - **WORKING**
-* Selectability of Armature Only Toggle - **WORKING**
-* Jump Frames with Shift+ Left or Right Arrow - Needs a user setting **WORKING**
-* In-Between - **WORKING**
-* Advanced Boomsmash - needs a collapse button **WORKING**
-* Simplify - **WORKING**
+* New Key Type - Need to be able to set current key type as well.
+* X-Ray Toggle
+* Selectability of Armature Only Toggle.
+* Jump Frames with Shift+ Left or Right Arrow - Needs a user setting.
+* In-Between - Make this have a slider and apply button. With a drop-down for selecting which type.
+* Advanced Boomsmash - Needs a collapse button.
+* Simplify
 * Dopesheet / Graph Editor Toggle Hotkey - **NOT WORKING**
 * Dynamic Parent - 3rd party, needs to be incorporated. **NOT WORKING**
 * Driver Constraint - 3rd party, needs to be incorporated. **NOT WORKING**
