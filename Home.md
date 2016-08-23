@@ -3,6 +3,8 @@
 [Road Map](https://github.com/thedaemon/Blender-Scripts/wiki/Road-Map)
 
 ## Usage Tutorial
+Shift Left and Shift Right move the current frame 4 frames.
+
 **Render Icon on Animator's Toolbox header**: This runs Boomsmash.
 ### Selection
 * **Select Armature Only**: This button toggles selectability of everything but the armature. This is useful so that you don't accidentally select a mesh or light when animating.
