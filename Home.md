@@ -3,9 +3,10 @@
 [Road Map](https://github.com/thedaemon/Blender-Scripts/wiki/Road-Map)
 
 ## Usage Tutorial
-Shift Left and Shift Right move the current frame 4 frames.
+### Hotkeys added
+Shift Left and Shift Right move the current frame 4 frames. *Will be made customizable.*
 
-**Render Icon on Animator's Toolbox header**: This runs Boomsmash.
+**Render Icon on Animator's Toolbox header**: This runs Boomsmash, which renders an opengl animation. Especially useful if you cannot get realtime playback in the viewport. Very similar to Maya's playblast.
 ### Selection
 * **Select Armature Only**: This button toggles selectability of everything but the armature. This is useful so that you don't accidentally select a mesh or light when animating.
 * **Reset All**: This reset's the selected bones transforms. *note: Does not reset custom properties.*
